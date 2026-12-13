@@ -1,7 +1,7 @@
 schemaVersion: 1.2
 
 endpoints:
- - name: rest-api
+- name: rest-api
   displayName: REST API
   type: REST
   networkVisibilities: 
