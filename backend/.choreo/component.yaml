@@ -1,11 +1,13 @@
 schemaVersion: 1.2
 
 endpoints:
-  -name: rest-api
-   displayName: REST API
-   service:
-     basePath: /
-    port: 8080
-    type: REST
-    networkVisibilities:
-     - Public
+ - name: rest-api
+  displayName: REST API
+  type: REST
+  networkVisibilities: 
+   - Public
+  service:
+    basePath: /
+    port: 8000
+
+  
